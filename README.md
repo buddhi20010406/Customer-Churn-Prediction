@@ -12,6 +12,10 @@ The project covers data preprocessing, exploratory data analysis (EDA), model de
 
 The Customer Churn Dataset contains **64,374 customer records** and 12 columns.
 
+### Customer Churn Dataset
+![Customer Churn Dataset](images/Summary_of_Customer_Churn_Dataset.png)
+
+
 The dataset includes the following variables:
 
 - CustomerID
@@ -30,6 +34,9 @@ The dataset includes the following variables:
 **Target Variable:**
 - `0` – Retained customers
 - `1` – Churned customers
+  
+### Customer Churn Distribution
+![Customer Churn Distribution](images/churn_distribution.png)
 
 The dataset contains 33,881 retained customers and 30,493 churned customers, with no missing values.
 
@@ -79,6 +86,9 @@ A baseline XGBoost classifier was developed, followed by hyperparameter optimiza
 
 The best configuration achieved a cross-validated F1-score of 0.9999.
 
+### XGBoost Confusion Matrix
+![XGBoost Confusion Matrix](images/xgboost_confusion_matrix.png)
+
 ### 2. Multilayer Perceptron (MLP)
 
 A feed-forward neural network was developed using TensorFlow/Keras.
@@ -102,6 +112,9 @@ Hyperparameter optimization was conducted using 12 combinations.
 - Batch size: 128
 
 The best configuration achieved a validation F1-score of 0.9921.
+
+### MLP Confusion Matrix
+![MLP Confusion Matrix](images/mlp_confusion_matrix.png)
 
 ## Model Performance Comparison
 
