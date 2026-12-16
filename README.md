@@ -36,7 +36,7 @@ The dataset includes the following variables:
 - `1` – Churned customers
   
 ### Customer Churn Distribution
-![Customer Churn Distribution](images/Customer Churn Distribution.png)
+![Customer Churn Distribution](./images/Customer%20Churn%20Distribution.png)
 
 The dataset contains 33,881 retained customers and 30,493 churned customers, with no missing values.
 
@@ -87,7 +87,7 @@ A baseline XGBoost classifier was developed, followed by hyperparameter optimiza
 The best configuration achieved a cross-validated F1-score of 0.9999.
 
 ### XGBoost Confusion Matrix
-![XGBoost Confusion Matrix](images/xgboostconfusionmatrix.png)
+![XGBoost Confusion Matrix](./images/xgboost%20confusion%20matrix.png)
 
 ### 2. Multilayer Perceptron (MLP)
 
@@ -114,7 +114,7 @@ Hyperparameter optimization was conducted using 12 combinations.
 The best configuration achieved a validation F1-score of 0.9921.
 
 ### MLP Confusion Matrix
-![MLP Confusion Matrix](images/mlpconfusionmatrix.png)
+![MLP Confusion Matrix](./images/mlp%20confusion%20matrix.png)
 
 ## Model Performance Comparison
 
