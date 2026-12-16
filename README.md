@@ -13,7 +13,7 @@ The project covers data preprocessing, exploratory data analysis (EDA), model de
 The Customer Churn Dataset contains **64,374 customer records** and 12 columns.
 
 ### Customer Churn Dataset
-![Customer Churn Dataset](images/SummaryofCustomerChurnDataset.png)
+![Customer Churn Dataset](./images/SummaryofCustomerChurnDataset.png)
 
 
 The dataset includes the following variables:
