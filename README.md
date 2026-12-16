@@ -87,7 +87,7 @@ A baseline XGBoost classifier was developed, followed by hyperparameter optimiza
 The best configuration achieved a cross-validated F1-score of 0.9999.
 
 ### XGBoost Confusion Matrix
-![XGBoost Confusion Matrix](./images/xgboost%20confusion%20matrix.png)
+![XGBoost Confusion Matrix](./images/XGBoost%20Confusion%20Matrix.png)
 
 ### 2. Multilayer Perceptron (MLP)
 
@@ -114,7 +114,7 @@ Hyperparameter optimization was conducted using 12 combinations.
 The best configuration achieved a validation F1-score of 0.9921.
 
 ### MLP Confusion Matrix
-![MLP Confusion Matrix](./images/mlp%20confusion%20matrix.png)
+![MLP Confusion Matrix](./images/MLP%20Confusion%20Matrix.png)
 
 ## Model Performance Comparison
 
