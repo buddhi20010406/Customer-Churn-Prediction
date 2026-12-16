@@ -36,7 +36,7 @@ The dataset includes the following variables:
 - `1` – Churned customers
   
 ### Customer Churn Distribution
-![Customer Churn Distribution](images/churndistribution.png)
+![Customer Churn Distribution](images/Customer Churn Distribution.png)
 
 The dataset contains 33,881 retained customers and 30,493 churned customers, with no missing values.
 
